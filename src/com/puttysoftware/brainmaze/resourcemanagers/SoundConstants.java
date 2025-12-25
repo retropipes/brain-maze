@@ -32,14 +32,13 @@ public class SoundConstants {
     public static final int SOUND_WALK_ON_WATER = 24;
     public static final int SOUND_WATER = 25;
     // Package-Protected Constants
-    static final String[] SOUND_NAMES = { "logo", "actionfailed", "button",
-            "crack", "down", "finish", "grab", "identify", "intopit", "lava",
-            "pushpull", "pushpull", "sinkblock", "slime", "spring", "sunstone",
-            "teleport", "unlock", "up", "walk", "walkfailed", "walkice",
-            "walklava", "walkslime", "walkwater", "water" };
+    static final String[] SOUND_NAMES = { "logo", "actionfailed", "button", "crack", "down", "finish", "grab",
+	    "identify", "intopit", "lava", "pushpull", "pushpull", "sinkblock", "slime", "spring", "sunstone",
+	    "teleport", "unlock", "up", "walk", "walkfailed", "walkice", "walklava", "walkslime", "walkwater",
+	    "water" };
 
     // Private constructor
     private SoundConstants() {
-        // Do nothing
+	// Do nothing
     }
 }

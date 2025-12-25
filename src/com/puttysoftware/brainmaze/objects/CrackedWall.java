@@ -17,39 +17,35 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class CrackedWall extends GenericWall {
     // Constructors
     public CrackedWall() {
-        super(ColorConstants.COLOR_BROWN);
-        this.setAttributeName("cracked");
-        this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
+	super(ColorConstants.COLOR_BROWN);
+	this.setAttributeName("cracked");
+	this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
     }
 
     @Override
     public String getName() {
-        return "Cracked Wall";
+	return "Cracked Wall";
     }
 
     @Override
     public String getPluralName() {
-        return "Cracked Walls";
+	return "Cracked Walls";
     }
 
     @Override
     public String getDescription() {
-        return "Cracked Walls break up into Damaged Walls if walked into.";
+	return "Cracked Walls break up into Damaged Walls if walked into.";
     }
 
     @Override
-    public void moveFailedAction(final boolean ie, final int dirX,
-            final int dirY, final ObjectInventory inv) {
-        final int z = BrainMaze.getApplication().getMazeManager().getMaze()
-                .getPlayerLocationZ();
-        BrainMaze.getApplication().getGameManager().morph(new DamagedWall(),
-                dirX, dirY, z, MazeConstants.LAYER_OBJECT);
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_CRACK);
+    public void moveFailedAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	final int z = BrainMaze.getApplication().getMazeManager().getMaze().getPlayerLocationZ();
+	BrainMaze.getApplication().getGameManager().morph(new DamagedWall(), dirX, dirY, z, MazeConstants.LAYER_OBJECT);
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_CRACK);
     }
 
     @Override
     protected void setTypes() {
-        this.type.set(TypeConstants.TYPE_WALL);
+	this.type.set(TypeConstants.TYPE_WALL);
     }
 }

@@ -8,8 +8,8 @@ package com.puttysoftware.brainmaze.generic;
 public abstract class GenericBoots extends GenericPass {
     // Constructors
     protected GenericBoots(final int tc) {
-        super();
-        this.setTemplateColor(tc);
+	super();
+	this.setTemplateColor(tc);
     }
 
     @Override
@@ -17,15 +17,15 @@ public abstract class GenericBoots extends GenericPass {
 
     @Override
     public final String getBaseName() {
-        return "boots";
+	return "boots";
     }
 
     @Override
     protected void setTypes() {
-        this.type.set(TypeConstants.TYPE_BOOTS);
-        this.type.set(TypeConstants.TYPE_PASS);
-        this.type.set(TypeConstants.TYPE_INFINITE_KEY);
-        this.type.set(TypeConstants.TYPE_KEY);
-        this.type.set(TypeConstants.TYPE_INVENTORYABLE);
+	this.type.set(TypeConstants.TYPE_BOOTS);
+	this.type.set(TypeConstants.TYPE_PASS);
+	this.type.set(TypeConstants.TYPE_INFINITE_KEY);
+	this.type.set(TypeConstants.TYPE_KEY);
+	this.type.set(TypeConstants.TYPE_INVENTORYABLE);
     }
 }

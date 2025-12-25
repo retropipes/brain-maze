@@ -11,22 +11,22 @@ import com.puttysoftware.brainmaze.generic.GenericSingleKey;
 public class YellowKey extends GenericSingleKey {
     // Constructors
     public YellowKey() {
-        super(ColorConstants.COLOR_YELLOW);
+	super(ColorConstants.COLOR_YELLOW);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Yellow Key";
+	return "Yellow Key";
     }
 
     @Override
     public String getPluralName() {
-        return "Yellow Keys";
+	return "Yellow Keys";
     }
 
     @Override
     public String getDescription() {
-        return "Yellow Keys will unlock Yellow Locks, and can only be used once.";
+	return "Yellow Keys will unlock Yellow Locks, and can only be used once.";
     }
 }

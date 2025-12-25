@@ -11,42 +11,42 @@ import com.puttysoftware.brainmaze.generic.GenericPassThroughObject;
 public class FakeWall extends GenericPassThroughObject {
     // Constructors
     public FakeWall() {
-        super(true);
-        this.setTemplateColor(ColorConstants.COLOR_GRAY);
+	super(true);
+	this.setTemplateColor(ColorConstants.COLOR_GRAY);
     }
 
     @Override
     public int getGameTemplateColor() {
-        return ColorConstants.COLOR_FAKE;
+	return ColorConstants.COLOR_FAKE;
     }
 
     @Override
     public String getGameCacheName() {
-        return "Fake Wall (Game)";
+	return "Fake Wall (Game)";
     }
 
     @Override
     public String getBaseName() {
-        return "wall_on";
+	return "wall_on";
     }
 
     @Override
     public String getName() {
-        return "Fake Wall";
+	return "Fake Wall";
     }
 
     @Override
     public String getGameName() {
-        return "Wall";
+	return "Wall";
     }
 
     @Override
     public String getPluralName() {
-        return "Fake Walls";
+	return "Fake Walls";
     }
 
     @Override
     public String getDescription() {
-        return "Fake Walls look like walls, but can be walked through.";
+	return "Fake Walls look like walls, but can be walked through.";
     }
 }

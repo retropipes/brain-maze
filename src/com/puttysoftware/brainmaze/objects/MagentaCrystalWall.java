@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckpoint;
 public class MagentaCrystalWall extends GenericCheckpoint {
     // Constructors
     public MagentaCrystalWall() {
-        super(new MagentaCrystal(), ColorConstants.COLOR_MAGENTA);
+	super(new MagentaCrystal(), ColorConstants.COLOR_MAGENTA);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Magenta Crystal Wall";
+	return "Magenta Crystal Wall";
     }
 
     @Override
     public String getPluralName() {
-        return "Magenta Crystal Walls";
+	return "Magenta Crystal Walls";
     }
 
     @Override
     public String getDescription() {
-        return "Magenta Crystal Walls require Magenta Crystals to open.";
+	return "Magenta Crystal Walls require Magenta Crystals to open.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal Wall";
+	return "Crystal Wall";
     }
 }

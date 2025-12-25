@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckKey;
 public class WhiteCrystal extends GenericCheckKey {
     // Constructors
     public WhiteCrystal() {
-        super(ColorConstants.COLOR_WHITE);
+	super(ColorConstants.COLOR_WHITE);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "White Crystal";
+	return "White Crystal";
     }
 
     @Override
     public String getPluralName() {
-        return "White Crystals";
+	return "White Crystals";
     }
 
     @Override
     public String getDescription() {
-        return "White Crystals will open White Crystal Walls.";
+	return "White Crystals will open White Crystal Walls.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal";
+	return "Crystal";
     }
 }

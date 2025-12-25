@@ -9,8 +9,8 @@ import com.puttysoftware.brainmaze.generic.GenericGeneratedEdge;
 
 public class GeneratedEdge extends GenericGeneratedEdge {
     // Constructors
-    public GeneratedEdge(final String n, final String b, final String p,
-            final String s1, final String s2, final String d) {
-        super(n, b, p, s1, s2, d);
+    public GeneratedEdge(final String n, final String b, final String p, final String s1, final String s2,
+	    final String d) {
+	super(n, b, p, s1, s2, d);
     }
 }

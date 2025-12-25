@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckpoint;
 public class SeaweedCrystalWall extends GenericCheckpoint {
     // Constructors
     public SeaweedCrystalWall() {
-        super(new SeaweedCrystal(), ColorConstants.COLOR_SEAWEED);
+	super(new SeaweedCrystal(), ColorConstants.COLOR_SEAWEED);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Seaweed Crystal Wall";
+	return "Seaweed Crystal Wall";
     }
 
     @Override
     public String getPluralName() {
-        return "Seaweed Crystal Walls";
+	return "Seaweed Crystal Walls";
     }
 
     @Override
     public String getDescription() {
-        return "Seaweed Crystal Walls require Seaweed Crystals to open.";
+	return "Seaweed Crystal Walls require Seaweed Crystals to open.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal Wall";
+	return "Crystal Wall";
     }
 }

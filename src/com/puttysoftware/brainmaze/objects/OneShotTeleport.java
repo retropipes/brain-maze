@@ -30,45 +30,41 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class OneShotTeleport extends GenericTeleport {
     // Constructors
     public OneShotTeleport() {
-        super(0, 0, 0, true, "one_shot");
+	super(0, 0, 0, true, "one_shot");
     }
 
-    public OneShotTeleport(final int destinationRow,
-            final int destinationColumn, final int destinationFloor) {
-        super(destinationRow, destinationColumn, destinationFloor, true,
-                "one_shot");
+    public OneShotTeleport(final int destinationRow, final int destinationColumn, final int destinationFloor) {
+	super(destinationRow, destinationColumn, destinationFloor, true, "one_shot");
     }
 
     // Scriptability
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        final Application app = BrainMaze.getApplication();
-        app.getGameManager().decay();
-        app.getGameManager().updatePositionAbsolute(this.getDestinationRow(),
-                this.getDestinationColumn(), this.getDestinationFloor());
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_TELEPORT);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	final Application app = BrainMaze.getApplication();
+	app.getGameManager().decay();
+	app.getGameManager().updatePositionAbsolute(this.getDestinationRow(), this.getDestinationColumn(),
+		this.getDestinationFloor());
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_TELEPORT);
     }
 
     @Override
     public String getName() {
-        return "One-Shot Teleport";
+	return "One-Shot Teleport";
     }
 
     @Override
     public String getPluralName() {
-        return "One-Shot Teleports";
+	return "One-Shot Teleports";
     }
 
     @Override
     public MazeObject editorPropertiesHook() {
-        final MazeEditor me = BrainMaze.getApplication().getEditor();
-        return me.editTeleportDestination(MazeEditor.TELEPORT_TYPE_ONESHOT);
+	final MazeEditor me = BrainMaze.getApplication().getEditor();
+	return me.editTeleportDestination(MazeEditor.TELEPORT_TYPE_ONESHOT);
     }
 
     @Override
     public String getDescription() {
-        return "One-Shot Teleports behave like regular Teleports, except they only work once.";
+	return "One-Shot Teleports behave like regular Teleports, except they only work once.";
     }
 }

@@ -14,32 +14,28 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public abstract class GenericToggleWall extends MazeObject {
     // Constructors
     protected GenericToggleWall(final boolean solidState, final int tc) {
-        super(solidState, false);
-        this.setTemplateColor(tc);
+	super(solidState, false);
+	this.setTemplateColor(tc);
     }
 
     @Override
     public final String getBaseName() {
-        if (this.isSolid()) {
-            return "wall_on";
-        } else {
-            return "wall_off";
-        }
+	if (this.isSolid()) {
+	    return "wall_on";
+	} else {
+	    return "wall_off";
+	}
     }
 
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK);
     }
 
     @Override
-    public void moveFailedAction(final boolean ie, final int dirX,
-            final int dirY, final ObjectInventory inv) {
-        BrainMaze.getApplication().showMessage("Can't go that way");
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK_FAILED);
+    public void moveFailedAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	BrainMaze.getApplication().showMessage("Can't go that way");
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK_FAILED);
     }
 
     @Override
@@ -47,21 +43,21 @@ public abstract class GenericToggleWall extends MazeObject {
 
     @Override
     public int getLayer() {
-        return MazeConstants.LAYER_OBJECT;
+	return MazeConstants.LAYER_OBJECT;
     }
 
     @Override
     protected void setTypes() {
-        this.type.set(TypeConstants.TYPE_TOGGLE_WALL);
+	this.type.set(TypeConstants.TYPE_TOGGLE_WALL);
     }
 
     @Override
     public int getCustomProperty(final int propID) {
-        return MazeObject.DEFAULT_CUSTOM_VALUE;
+	return MazeObject.DEFAULT_CUSTOM_VALUE;
     }
 
     @Override
     public void setCustomProperty(final int propID, final int value) {
-        // Do nothing
+	// Do nothing
     }
 }

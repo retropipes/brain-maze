@@ -15,32 +15,30 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class WhiteLock extends GenericSingleLock {
     // Constructors
     public WhiteLock() {
-        super(new WhiteKey(), ColorConstants.COLOR_WHITE);
+	super(new WhiteKey(), ColorConstants.COLOR_WHITE);
     }
 
     // Scriptability
     @Override
-    public void moveFailedAction(final boolean ie, final int dirX,
-            final int dirY, final ObjectInventory inv) {
-        if (this.isConditionallySolid(inv)) {
-            BrainMaze.getApplication().showMessage("You need a white key");
-        }
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK_FAILED);
+    public void moveFailedAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	if (this.isConditionallySolid(inv)) {
+	    BrainMaze.getApplication().showMessage("You need a white key");
+	}
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK_FAILED);
     }
 
     @Override
     public String getName() {
-        return "White Lock";
+	return "White Lock";
     }
 
     @Override
     public String getPluralName() {
-        return "White Locks";
+	return "White Locks";
     }
 
     @Override
     public String getDescription() {
-        return "White Locks require White Keys to open.";
+	return "White Locks require White Keys to open.";
     }
 }

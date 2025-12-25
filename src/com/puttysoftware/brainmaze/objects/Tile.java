@@ -12,32 +12,32 @@ import com.puttysoftware.brainmaze.generic.TypeConstants;
 public class Tile extends GenericGround {
     // Constructors
     public Tile() {
-        super(true, true, true, true, ColorConstants.COLOR_NONE);
+	super(true, true, true, true, ColorConstants.COLOR_NONE);
     }
 
     @Override
     public final String getBaseName() {
-        return "tile";
+	return "tile";
     }
 
     @Override
     public String getName() {
-        return "Tile";
+	return "Tile";
     }
 
     @Override
     public String getPluralName() {
-        return "Tiles";
+	return "Tiles";
     }
 
     @Override
     public String getDescription() {
-        return "Tile is one of the many types of ground - unlike other types of ground, objects can be pushed and pulled over Tiles.";
+	return "Tile is one of the many types of ground - unlike other types of ground, objects can be pushed and pulled over Tiles.";
     }
 
     @Override
     protected void setTypes() {
-        super.setTypes();
-        this.type.set(TypeConstants.TYPE_GENERATION_ELIGIBLE);
+	super.setTypes();
+	this.type.set(TypeConstants.TYPE_GENERATION_ELIGIBLE);
     }
 }

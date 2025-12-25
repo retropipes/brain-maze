@@ -14,44 +14,40 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class InvisibleSpringboard extends Springboard {
     // Constructors
     public InvisibleSpringboard() {
-        super();
+	super();
     }
 
     @Override
-    public void moveFailedAction(final boolean ie, final int dirX,
-            final int dirY, final ObjectInventory inv) {
-        BrainMaze.getApplication()
-                .showMessage("Some unseen force prevents movement that way...");
+    public void moveFailedAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	BrainMaze.getApplication().showMessage("Some unseen force prevents movement that way...");
     }
 
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        final Application app = BrainMaze.getApplication();
-        app.getGameManager().updatePositionAbsolute(this.getDestinationRow(),
-                this.getDestinationColumn(), this.getDestinationFloor());
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_SPRINGBOARD);
-        BrainMaze.getApplication().showMessage("Invisible Springboard!");
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	final Application app = BrainMaze.getApplication();
+	app.getGameManager().updatePositionAbsolute(this.getDestinationRow(), this.getDestinationColumn(),
+		this.getDestinationFloor());
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_SPRINGBOARD);
+	BrainMaze.getApplication().showMessage("Invisible Springboard!");
     }
 
     @Override
     public String getName() {
-        return "Invisible Springboard";
+	return "Invisible Springboard";
     }
 
     @Override
     public String getGameName() {
-        return "Empty";
+	return "Empty";
     }
 
     @Override
     public String getPluralName() {
-        return "Invislble Springboards";
+	return "Invislble Springboards";
     }
 
     @Override
     public String getDescription() {
-        return "Invisible Springboards bounce anything that wanders into them to the floor above. If one of these is placed on the top-most floor, it is impassable.";
+	return "Invisible Springboards bounce anything that wanders into them to the floor above. If one of these is placed on the top-most floor, it is impassable.";
     }
 }

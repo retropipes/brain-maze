@@ -11,22 +11,22 @@ import com.puttysoftware.brainmaze.generic.GenericMovableObject;
 public class PushablePullableBlock extends GenericMovableObject {
     // Constructors
     public PushablePullableBlock() {
-        super(true, true, "pullable");
-        this.setTemplateColor(ColorConstants.COLOR_BLOCK);
+	super(true, true, "pullable");
+	this.setTemplateColor(ColorConstants.COLOR_BLOCK);
     }
 
     @Override
     public String getName() {
-        return "Pushable/Pullable Block";
+	return "Pushable/Pullable Block";
     }
 
     @Override
     public String getPluralName() {
-        return "Pushable/Pullable Blocks";
+	return "Pushable/Pullable Blocks";
     }
 
     @Override
     public String getDescription() {
-        return "Pushable/Pullable Blocks can be both pushed and pulled.";
+	return "Pushable/Pullable Blocks can be both pushed and pulled.";
     }
 }

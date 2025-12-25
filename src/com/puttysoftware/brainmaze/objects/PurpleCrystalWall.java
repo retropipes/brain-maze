@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckpoint;
 public class PurpleCrystalWall extends GenericCheckpoint {
     // Constructors
     public PurpleCrystalWall() {
-        super(new PurpleCrystal(), ColorConstants.COLOR_PURPLE);
+	super(new PurpleCrystal(), ColorConstants.COLOR_PURPLE);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Purple Crystal Wall";
+	return "Purple Crystal Wall";
     }
 
     @Override
     public String getPluralName() {
-        return "Purple Crystal Walls";
+	return "Purple Crystal Walls";
     }
 
     @Override
     public String getDescription() {
-        return "Purple Crystal Walls require Purple Crystals to open.";
+	return "Purple Crystal Walls require Purple Crystals to open.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal Wall";
+	return "Crystal Wall";
     }
 }

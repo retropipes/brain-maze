@@ -15,38 +15,38 @@ public class Extension {
 
     // Methods
     public static String getPreferencesExtension() {
-        return Extension.PREFERENCES_EXTENSION;
+	return Extension.PREFERENCES_EXTENSION;
     }
 
     public static String getGameExtension() {
-        return Extension.GAME_EXTENSION;
+	return Extension.GAME_EXTENSION;
     }
 
     public static String getGameExtensionWithPeriod() {
-        return "." + Extension.GAME_EXTENSION;
+	return "." + Extension.GAME_EXTENSION;
     }
 
     public static String getMazeExtension() {
-        return Extension.MAZE_EXTENSION;
+	return Extension.MAZE_EXTENSION;
     }
 
     public static String getMazeExtensionWithPeriod() {
-        return "." + Extension.MAZE_EXTENSION;
+	return "." + Extension.MAZE_EXTENSION;
     }
 
     public static String getSavedGameExtension() {
-        return Extension.SAVED_GAME_EXTENSION;
+	return Extension.SAVED_GAME_EXTENSION;
     }
 
     public static String getSavedGameExtensionWithPeriod() {
-        return "." + Extension.SAVED_GAME_EXTENSION;
+	return "." + Extension.SAVED_GAME_EXTENSION;
     }
 
     public static String getRuleSetExtension() {
-        return Extension.RULE_SET_EXTENSION;
+	return Extension.RULE_SET_EXTENSION;
     }
 
     public static String getRuleSetExtensionWithPeriod() {
-        return "." + Extension.RULE_SET_EXTENSION;
+	return "." + Extension.RULE_SET_EXTENSION;
     }
 }

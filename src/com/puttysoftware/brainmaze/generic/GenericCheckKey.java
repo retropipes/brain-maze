@@ -8,17 +8,17 @@ package com.puttysoftware.brainmaze.generic;
 public abstract class GenericCheckKey extends GenericInventoryableObject {
     // Constructors
     protected GenericCheckKey() {
-        super();
+	super();
     }
 
     protected GenericCheckKey(final int templateColor) {
-        super();
-        this.setTemplateColor(templateColor);
+	super();
+	this.setTemplateColor(templateColor);
     }
 
     @Override
     protected void setTypes() {
-        this.type.set(TypeConstants.TYPE_KEY);
-        this.type.set(TypeConstants.TYPE_CHECK_KEY);
+	this.type.set(TypeConstants.TYPE_KEY);
+	this.type.set(TypeConstants.TYPE_CHECK_KEY);
     }
 }

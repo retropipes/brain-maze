@@ -7,17 +7,16 @@ package com.puttysoftware.brainmaze.generic;
 
 public abstract class GenericInfiniteLock extends GenericLock {
     protected GenericInfiniteLock(final GenericInfiniteKey mgk) {
-        super(mgk);
+	super(mgk);
     }
 
-    protected GenericInfiniteLock(final GenericInfiniteKey mgk,
-            final boolean doesAcceptPushInto) {
-        super(mgk, doesAcceptPushInto);
+    protected GenericInfiniteLock(final GenericInfiniteKey mgk, final boolean doesAcceptPushInto) {
+	super(mgk, doesAcceptPushInto);
     }
 
     @Override
     protected void setTypes() {
-        this.type.set(TypeConstants.TYPE_INFINITE_LOCK);
-        this.type.set(TypeConstants.TYPE_LOCK);
+	this.type.set(TypeConstants.TYPE_INFINITE_LOCK);
+	this.type.set(TypeConstants.TYPE_LOCK);
     }
 }

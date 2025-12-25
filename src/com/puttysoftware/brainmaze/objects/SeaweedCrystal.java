@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckKey;
 public class SeaweedCrystal extends GenericCheckKey {
     // Constructors
     public SeaweedCrystal() {
-        super(ColorConstants.COLOR_SEAWEED);
+	super(ColorConstants.COLOR_SEAWEED);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Seaweed Crystal";
+	return "Seaweed Crystal";
     }
 
     @Override
     public String getPluralName() {
-        return "Seaweed Crystals";
+	return "Seaweed Crystals";
     }
 
     @Override
     public String getDescription() {
-        return "Seaweed Crystals will open Seaweed Crystal Walls.";
+	return "Seaweed Crystals will open Seaweed Crystal Walls.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal";
+	return "Crystal";
     }
 }

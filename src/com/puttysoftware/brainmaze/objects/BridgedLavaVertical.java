@@ -14,36 +14,34 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class BridgedLavaVertical extends GenericGround {
     // Constructors
     public BridgedLavaVertical() {
-        super(ColorConstants.COLOR_ORANGE);
-        this.setAttributeName("bridge_ns");
-        this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
+	super(ColorConstants.COLOR_ORANGE);
+	this.setAttributeName("bridge_ns");
+	this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
     }
 
     // Scriptability
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK);
     }
 
     @Override
     public String getName() {
-        return "Bridged Lava Vertical";
+	return "Bridged Lava Vertical";
     }
 
     @Override
     public String getPluralName() {
-        return "Squares of Bridged Lava Vertical";
+	return "Squares of Bridged Lava Vertical";
     }
 
     @Override
     public boolean overridesDefaultPostMove() {
-        return true;
+	return true;
     }
 
     @Override
     public String getDescription() {
-        return "Bridged Lava Vertical, unlike Lava, can be walked on.";
+	return "Bridged Lava Vertical, unlike Lava, can be walked on.";
     }
 }

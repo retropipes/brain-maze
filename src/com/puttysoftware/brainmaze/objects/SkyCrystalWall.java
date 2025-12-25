@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckpoint;
 public class SkyCrystalWall extends GenericCheckpoint {
     // Constructors
     public SkyCrystalWall() {
-        super(new SkyCrystal(), ColorConstants.COLOR_SKY);
+	super(new SkyCrystal(), ColorConstants.COLOR_SKY);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Sky Crystal Wall";
+	return "Sky Crystal Wall";
     }
 
     @Override
     public String getPluralName() {
-        return "Sky Crystal Walls";
+	return "Sky Crystal Walls";
     }
 
     @Override
     public String getDescription() {
-        return "Sky Crystal Walls require Sky Crystals to open.";
+	return "Sky Crystal Walls require Sky Crystals to open.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal Wall";
+	return "Crystal Wall";
     }
 }

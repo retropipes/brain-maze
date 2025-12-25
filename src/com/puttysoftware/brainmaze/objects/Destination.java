@@ -11,26 +11,26 @@ import com.puttysoftware.brainmaze.generic.MazeObject;
 public class Destination extends GenericTeleport {
     // Constructors
     public Destination() {
-        super(0, 0, 0, false, "destination");
+	super(0, 0, 0, false, "destination");
     }
 
     @Override
     public String getName() {
-        return "Destination";
+	return "Destination";
     }
 
     @Override
     public String getPluralName() {
-        return "Destinations";
+	return "Destinations";
     }
 
     @Override
     public MazeObject editorPropertiesHook() {
-        return this;
+	return this;
     }
 
     @Override
     public String getDescription() {
-        return "";
+	return "";
     }
 }

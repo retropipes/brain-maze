@@ -7,30 +7,29 @@ package com.puttysoftware.brainmaze.objects;
 
 import com.puttysoftware.brainmaze.generic.GenericInvisibleConditionalTeleport;
 
-public class InvisibleConditionalChainTeleport
-        extends GenericInvisibleConditionalTeleport {
+public class InvisibleConditionalChainTeleport extends GenericInvisibleConditionalTeleport {
     // Constructors
     public InvisibleConditionalChainTeleport() {
-        super("conditional_chain");
+	super("conditional_chain");
     }
 
     @Override
     public String getName() {
-        return "Invisible Conditional Chain Teleport";
+	return "Invisible Conditional Chain Teleport";
     }
 
     @Override
     public String getPluralName() {
-        return "Invisible Conditional Chain Teleports";
+	return "Invisible Conditional Chain Teleports";
     }
 
     @Override
     public String getDescription() {
-        return "Invisible Conditional Chain Teleports send you to one of two predetermined destinations when stepped on, depending on how many Sun or Moon Stones are in your inventory, and cannot be seen.";
+	return "Invisible Conditional Chain Teleports send you to one of two predetermined destinations when stepped on, depending on how many Sun or Moon Stones are in your inventory, and cannot be seen.";
     }
 
     @Override
     public String getGameName() {
-        return "Empty";
+	return "Empty";
     }
 }

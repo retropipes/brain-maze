@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckKey;
 public class SkyCrystal extends GenericCheckKey {
     // Constructors
     public SkyCrystal() {
-        super(ColorConstants.COLOR_SKY);
+	super(ColorConstants.COLOR_SKY);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Sky Crystal";
+	return "Sky Crystal";
     }
 
     @Override
     public String getPluralName() {
-        return "Sky Crystals";
+	return "Sky Crystals";
     }
 
     @Override
     public String getDescription() {
-        return "Sky Crystals will open Sky Crystal Walls.";
+	return "Sky Crystals will open Sky Crystal Walls.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal";
+	return "Crystal";
     }
 }

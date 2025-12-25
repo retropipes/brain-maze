@@ -19,62 +19,55 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class Water extends GenericField {
     // Constructors
     public Water() {
-        super(new AquaBoots(), true, ColorConstants.COLOR_WATER);
+	super(new AquaBoots(), true, ColorConstants.COLOR_WATER);
     }
 
     // Scriptability
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK_ON_WATER);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK_ON_WATER);
     }
 
     @Override
-    public void moveFailedAction(final boolean ie, final int dirX,
-            final int dirY, final ObjectInventory inv) {
-        BrainMaze.getApplication().showMessage("You'll drown");
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WATER);
+    public void moveFailedAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	BrainMaze.getApplication().showMessage("You'll drown");
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WATER);
     }
 
     @Override
-    public void pushIntoAction(final ObjectInventory inv,
-            final MazeObject pushed, final int x, final int y, final int z) {
-        final Application app = BrainMaze.getApplication();
-        if (pushed.isPushable()) {
-            app.getGameManager().morph(new SunkenBlock(), x, y, z,
-                    MazeConstants.LAYER_GROUND);
-            app.getGameManager().morph(new Empty(), x, y, z,
-                    MazeConstants.LAYER_OBJECT);
-            SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                    SoundConstants.SOUND_SINK_BLOCK);
-        }
+    public void pushIntoAction(final ObjectInventory inv, final MazeObject pushed, final int x, final int y,
+	    final int z) {
+	final Application app = BrainMaze.getApplication();
+	if (pushed.isPushable()) {
+	    app.getGameManager().morph(new SunkenBlock(), x, y, z, MazeConstants.LAYER_GROUND);
+	    app.getGameManager().morph(new Empty(), x, y, z, MazeConstants.LAYER_OBJECT);
+	    SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_SINK_BLOCK);
+	}
     }
 
     @Override
     public String getName() {
-        return "Water";
+	return "Water";
     }
 
     @Override
     public String getPluralName() {
-        return "Squares of Water";
+	return "Squares of Water";
     }
 
     @Override
     public boolean overridesDefaultPostMove() {
-        return true;
+	return true;
     }
 
     @Override
     public String getDescription() {
-        return "Water is too unstable to walk on without Aqua Boots.";
+	return "Water is too unstable to walk on without Aqua Boots.";
     }
 
     @Override
     protected void setTypes() {
-        super.setTypes();
-        this.type.set(TypeConstants.TYPE_GENERATION_ELIGIBLE);
+	super.setTypes();
+	this.type.set(TypeConstants.TYPE_GENERATION_ELIGIBLE);
     }
 }

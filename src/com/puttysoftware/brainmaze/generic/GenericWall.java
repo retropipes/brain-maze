@@ -14,39 +14,34 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public abstract class GenericWall extends MazeObject {
     // Constructors
     protected GenericWall(final int tc) {
-        super(true, true);
-        this.setTemplateColor(tc);
+	super(true, true);
+	this.setTemplateColor(tc);
     }
 
     protected GenericWall(final boolean sightBlock, final int tc) {
-        super(true, sightBlock);
-        this.setTemplateColor(tc);
+	super(true, sightBlock);
+	this.setTemplateColor(tc);
     }
 
-    protected GenericWall(final boolean isDestroyable,
-            final boolean doesChainReact) {
-        super(true, false, false, false, false, false, false, true,
-                isDestroyable, doesChainReact, true);
+    protected GenericWall(final boolean isDestroyable, final boolean doesChainReact) {
+	super(true, false, false, false, false, false, false, true, isDestroyable, doesChainReact, true);
     }
 
     @Override
     public String getBaseName() {
-        return "wall_on";
+	return "wall_on";
     }
 
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        // Do nothing
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	// Do nothing
     }
 
     @Override
-    public void moveFailedAction(final boolean ie, final int dirX,
-            final int dirY, final ObjectInventory inv) {
-        BrainMaze.getApplication().showMessage("Can't go that way");
-        // Play move failed sound, if it's enabled
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK_FAILED);
+    public void moveFailedAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	BrainMaze.getApplication().showMessage("Can't go that way");
+	// Play move failed sound, if it's enabled
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK_FAILED);
     }
 
     @Override
@@ -54,21 +49,21 @@ public abstract class GenericWall extends MazeObject {
 
     @Override
     public int getLayer() {
-        return MazeConstants.LAYER_OBJECT;
+	return MazeConstants.LAYER_OBJECT;
     }
 
     @Override
     protected void setTypes() {
-        this.type.set(TypeConstants.TYPE_WALL);
+	this.type.set(TypeConstants.TYPE_WALL);
     }
 
     @Override
     public int getCustomProperty(final int propID) {
-        return MazeObject.DEFAULT_CUSTOM_VALUE;
+	return MazeObject.DEFAULT_CUSTOM_VALUE;
     }
 
     @Override
     public void setCustomProperty(final int propID, final int value) {
-        // Do nothing
+	// Do nothing
     }
 }

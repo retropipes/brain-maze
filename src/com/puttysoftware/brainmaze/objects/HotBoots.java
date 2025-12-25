@@ -12,33 +12,29 @@ import com.puttysoftware.brainmaze.generic.GenericBoots;
 public class HotBoots extends GenericBoots {
     // Constructors
     public HotBoots() {
-        super(ColorConstants.COLOR_RED);
+	super(ColorConstants.COLOR_RED);
     }
 
     @Override
     public String getName() {
-        return "Hot Boots";
+	return "Hot Boots";
     }
 
     @Override
     public String getPluralName() {
-        return "Pairs of Hot Boots";
+	return "Pairs of Hot Boots";
     }
 
     @Override
     public String getDescription() {
-        return "Hot Boots transform any ground into Hot Rock as you walk. Note that you can only wear one pair of boots at once.";
+	return "Hot Boots transform any ground into Hot Rock as you walk. Note that you can only wear one pair of boots at once.";
     }
 
     @Override
     public void stepAction() {
-        final int x = BrainMaze.getApplication().getMazeManager().getMaze()
-                .getPlayerLocationX();
-        final int y = BrainMaze.getApplication().getMazeManager().getMaze()
-                .getPlayerLocationY();
-        final int z = BrainMaze.getApplication().getMazeManager().getMaze()
-                .getPlayerLocationZ();
-        BrainMaze.getApplication().getMazeManager().getMaze().hotGround(x, y,
-                z);
+	final int x = BrainMaze.getApplication().getMazeManager().getMaze().getPlayerLocationX();
+	final int y = BrainMaze.getApplication().getMazeManager().getMaze().getPlayerLocationY();
+	final int z = BrainMaze.getApplication().getMazeManager().getMaze().getPlayerLocationZ();
+	BrainMaze.getApplication().getMazeManager().getMaze().hotGround(x, y, z);
     }
 }

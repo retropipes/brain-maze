@@ -12,27 +12,27 @@ import com.puttysoftware.brainmaze.generic.TypeConstants;
 public class Sand extends GenericGround {
     // Constructors
     public Sand() {
-        super(ColorConstants.COLOR_SAND);
+	super(ColorConstants.COLOR_SAND);
     }
 
     @Override
     public String getName() {
-        return "Sand";
+	return "Sand";
     }
 
     @Override
     public String getPluralName() {
-        return "Squares of Sand";
+	return "Squares of Sand";
     }
 
     @Override
     public String getDescription() {
-        return "Sand is one of the many types of ground.";
+	return "Sand is one of the many types of ground.";
     }
 
     @Override
     protected void setTypes() {
-        super.setTypes();
-        this.type.set(TypeConstants.TYPE_GENERATION_ELIGIBLE);
+	super.setTypes();
+	this.type.set(TypeConstants.TYPE_GENERATION_ELIGIBLE);
     }
 }

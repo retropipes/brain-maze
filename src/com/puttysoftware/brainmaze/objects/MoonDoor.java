@@ -11,28 +11,28 @@ import com.puttysoftware.brainmaze.generic.GenericCheckpoint;
 public class MoonDoor extends GenericCheckpoint {
     // Constructors
     public MoonDoor() {
-        super(new MoonStone());
-        this.setTemplateColor(ColorConstants.COLOR_MOON_DOOR);
+	super(new MoonStone());
+	this.setTemplateColor(ColorConstants.COLOR_MOON_DOOR);
     }
 
     @Override
     public String getBaseName() {
-        return "Door";
+	return "Door";
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Moon Door";
+	return "Moon Door";
     }
 
     @Override
     public String getPluralName() {
-        return "Moon Doors";
+	return "Moon Doors";
     }
 
     @Override
     public String getDescription() {
-        return "Moon Doors will not allow passage without enough Moon Stones.";
+	return "Moon Doors will not allow passage without enough Moon Stones.";
     }
 }

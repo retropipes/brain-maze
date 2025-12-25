@@ -13,38 +13,36 @@ import com.puttysoftware.brainmaze.generic.MazeObject;
 public class InvisibleBlockTeleport extends GenericInvisibleBlockTeleport {
     // Constructors
     public InvisibleBlockTeleport() {
-        super(0, 0, 0, "teleport");
+	super(0, 0, 0, "teleport");
     }
 
-    public InvisibleBlockTeleport(final int destinationRow,
-            final int destinationColumn, final int destinationFloor) {
-        super(destinationRow, destinationColumn, destinationFloor, "teleport");
+    public InvisibleBlockTeleport(final int destinationRow, final int destinationColumn, final int destinationFloor) {
+	super(destinationRow, destinationColumn, destinationFloor, "teleport");
     }
 
     @Override
     public String getName() {
-        return "Invisible Block Teleport";
+	return "Invisible Block Teleport";
     }
 
     @Override
     public String getGameName() {
-        return "Empty";
+	return "Empty";
     }
 
     @Override
     public String getPluralName() {
-        return "Invisible Block Teleports";
+	return "Invisible Block Teleports";
     }
 
     @Override
     public MazeObject editorPropertiesHook() {
-        final MazeEditor me = BrainMaze.getApplication().getEditor();
-        return me.editTeleportDestination(
-                MazeEditor.TELEPORT_TYPE_INVISIBLE_BLOCK);
+	final MazeEditor me = BrainMaze.getApplication().getEditor();
+	return me.editTeleportDestination(MazeEditor.TELEPORT_TYPE_INVISIBLE_BLOCK);
     }
 
     @Override
     public String getDescription() {
-        return "Invisible Block Teleports send blocks to a predetermined destination when blocks are moved into them.";
+	return "Invisible Block Teleports send blocks to a predetermined destination when blocks are moved into them.";
     }
 }

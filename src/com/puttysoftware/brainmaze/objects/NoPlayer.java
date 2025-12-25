@@ -16,38 +16,36 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class NoPlayer extends GenericAntiObject {
     // Constructors
     public NoPlayer() {
-        super();
-        this.setTemplateColor(ColorConstants.COLOR_NONE);
-        this.setAttributeName("no");
-        this.setAttributeTemplateColor(ColorConstants.COLOR_RED);
+	super();
+	this.setTemplateColor(ColorConstants.COLOR_NONE);
+	this.setAttributeName("no");
+	this.setAttributeTemplateColor(ColorConstants.COLOR_RED);
     }
 
     @Override
     public final String getBaseName() {
-        return "player";
+	return "player";
     }
 
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        final Application app = BrainMaze.getApplication();
-        app.getGameManager().backUpPlayer(this);
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK_FAILED);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	final Application app = BrainMaze.getApplication();
+	app.getGameManager().backUpPlayer(this);
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK_FAILED);
     }
 
     @Override
     public String getName() {
-        return "No Player";
+	return "No Player";
     }
 
     @Override
     public String getPluralName() {
-        return "No Players";
+	return "No Players";
     }
 
     @Override
     public String getDescription() {
-        return "No Players prevent players from attempting to pass through.";
+	return "No Players prevent players from attempting to pass through.";
     }
 }

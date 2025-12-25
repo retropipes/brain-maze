@@ -15,31 +15,29 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class MoonStone extends GenericCheckKey {
     // Constructors
     public MoonStone() {
-        super();
+	super();
     }
 
     @Override
     public String getName() {
-        return "Moon Stone";
+	return "Moon Stone";
     }
 
     @Override
     public String getPluralName() {
-        return "Moon Stones";
+	return "Moon Stones";
     }
 
     @Override
     public String getDescription() {
-        return "Moon Stones act as a trigger for other actions when collected.";
+	return "Moon Stones act as a trigger for other actions when collected.";
     }
 
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        inv.addItem(this);
-        final Application app = BrainMaze.getApplication();
-        app.getGameManager().decay();
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_SUN_STONE);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	inv.addItem(this);
+	final Application app = BrainMaze.getApplication();
+	app.getGameManager().decay();
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_SUN_STONE);
     }
 }

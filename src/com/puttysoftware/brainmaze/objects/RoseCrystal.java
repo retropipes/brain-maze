@@ -11,27 +11,27 @@ import com.puttysoftware.brainmaze.generic.GenericCheckKey;
 public class RoseCrystal extends GenericCheckKey {
     // Constructors
     public RoseCrystal() {
-        super(ColorConstants.COLOR_ROSE);
+	super(ColorConstants.COLOR_ROSE);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Rose Crystal";
+	return "Rose Crystal";
     }
 
     @Override
     public String getPluralName() {
-        return "Rose Crystals";
+	return "Rose Crystals";
     }
 
     @Override
     public String getDescription() {
-        return "Rose Crystals will open Rose Crystal Walls.";
+	return "Rose Crystals will open Rose Crystal Walls.";
     }
 
     @Override
     public String getBaseName() {
-        return "Crystal";
+	return "Crystal";
     }
 }

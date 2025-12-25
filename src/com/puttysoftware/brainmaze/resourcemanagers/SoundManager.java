@@ -15,14 +15,14 @@ public class SoundManager {
     private static Class<?> LOAD_CLASS = SoundManager.class;
 
     public static void playSound(final int soundCat, final int soundID) {
-        if (PreferencesManager.getSoundEnabled(soundCat + 1)) {
-            try {
-                final String soundName = SoundConstants.SOUND_NAMES[soundID];
-                DianeSoundPlayer.playSource(SoundManager.LOAD_CLASS.getResource(
-                        SoundManager.LOAD_PATH + soundName.toLowerCase() + ".wav"));
-            } catch (final ArrayIndexOutOfBoundsException aioob) {
-                // Do nothing
-            }
-        }
+	if (PreferencesManager.getSoundEnabled(soundCat + 1)) {
+	    try {
+		final String soundName = SoundConstants.SOUND_NAMES[soundID];
+		DianeSoundPlayer.playSource(
+			SoundManager.LOAD_CLASS.getResource(SoundManager.LOAD_PATH + soundName.toLowerCase() + ".wav"));
+	    } catch (final ArrayIndexOutOfBoundsException aioob) {
+		// Do nothing
+	    }
+	}
     }
 }

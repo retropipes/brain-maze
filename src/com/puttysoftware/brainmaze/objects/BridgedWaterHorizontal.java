@@ -14,36 +14,34 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class BridgedWaterHorizontal extends GenericGround {
     // Constructors
     public BridgedWaterHorizontal() {
-        super(ColorConstants.COLOR_WATER);
-        this.setAttributeName("bridge_ew");
-        this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
+	super(ColorConstants.COLOR_WATER);
+	this.setAttributeName("bridge_ew");
+	this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
     }
 
     // Scriptability
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK);
     }
 
     @Override
     public String getName() {
-        return "Bridged Water Horizontal";
+	return "Bridged Water Horizontal";
     }
 
     @Override
     public String getPluralName() {
-        return "Squares of Bridged Water Horizontal";
+	return "Squares of Bridged Water Horizontal";
     }
 
     @Override
     public boolean overridesDefaultPostMove() {
-        return true;
+	return true;
     }
 
     @Override
     public String getDescription() {
-        return "Bridged Water Horizontal, unlike Water, can be walked on.";
+	return "Bridged Water Horizontal, unlike Water, can be walked on.";
     }
 }

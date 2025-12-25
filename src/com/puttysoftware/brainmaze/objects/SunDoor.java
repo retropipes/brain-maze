@@ -11,28 +11,28 @@ import com.puttysoftware.brainmaze.generic.GenericCheckpoint;
 public class SunDoor extends GenericCheckpoint {
     // Constructors
     public SunDoor() {
-        super(new SunStone());
-        this.setTemplateColor(ColorConstants.COLOR_SUN_DOOR);
+	super(new SunStone());
+	this.setTemplateColor(ColorConstants.COLOR_SUN_DOOR);
     }
 
     @Override
     public String getBaseName() {
-        return "Door";
+	return "Door";
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Sun Door";
+	return "Sun Door";
     }
 
     @Override
     public String getPluralName() {
-        return "Sun Doors";
+	return "Sun Doors";
     }
 
     @Override
     public String getDescription() {
-        return "Sun Doors will not allow passage without enough Sun Stones.";
+	return "Sun Doors will not allow passage without enough Sun Stones.";
     }
 }

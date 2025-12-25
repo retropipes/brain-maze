@@ -11,22 +11,22 @@ import com.puttysoftware.brainmaze.generic.GenericSingleKey;
 public class RedKey extends GenericSingleKey {
     // Constructors
     public RedKey() {
-        super(ColorConstants.COLOR_RED);
+	super(ColorConstants.COLOR_RED);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Red Key";
+	return "Red Key";
     }
 
     @Override
     public String getPluralName() {
-        return "Red Keys";
+	return "Red Keys";
     }
 
     @Override
     public String getDescription() {
-        return "Red Keys will unlock Red Locks, and can only be used once.";
+	return "Red Keys will unlock Red Locks, and can only be used once.";
     }
 }

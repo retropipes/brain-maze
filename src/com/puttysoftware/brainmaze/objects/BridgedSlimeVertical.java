@@ -14,36 +14,34 @@ import com.puttysoftware.brainmaze.resourcemanagers.SoundManager;
 public class BridgedSlimeVertical extends GenericGround {
     // Constructors
     public BridgedSlimeVertical() {
-        super(ColorConstants.COLOR_GREEN);
-        this.setAttributeName("bridge_ns");
-        this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
+	super(ColorConstants.COLOR_GREEN);
+	this.setAttributeName("bridge_ns");
+	this.setAttributeTemplateColor(ColorConstants.COLOR_NONE);
     }
 
     // Scriptability
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                SoundConstants.SOUND_WALK);
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK);
     }
 
     @Override
     public String getName() {
-        return "Bridged Slime Vertical";
+	return "Bridged Slime Vertical";
     }
 
     @Override
     public String getPluralName() {
-        return "Squares of Bridged Slime Vertical";
+	return "Squares of Bridged Slime Vertical";
     }
 
     @Override
     public boolean overridesDefaultPostMove() {
-        return true;
+	return true;
     }
 
     @Override
     public String getDescription() {
-        return "Bridged Slime Vertical, unlike Slime, can be walked on.";
+	return "Bridged Slime Vertical, unlike Slime, can be walked on.";
     }
 }

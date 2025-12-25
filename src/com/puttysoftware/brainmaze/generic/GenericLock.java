@@ -19,77 +19,71 @@ public abstract class GenericLock extends MazeObject {
 
     // Constructors
     protected GenericLock(final GenericKey mgk) {
-        super(true, false);
-        this.key = mgk;
+	super(true, false);
+	this.key = mgk;
     }
 
-    protected GenericLock(final GenericKey mgk,
-            final boolean doesAcceptPushInto) {
-        super(true, false, doesAcceptPushInto, false, false, false, false, true,
-                false);
-        this.key = mgk;
+    protected GenericLock(final GenericKey mgk, final boolean doesAcceptPushInto) {
+	super(true, false, doesAcceptPushInto, false, false, false, false, true, false);
+	this.key = mgk;
     }
 
     @Override
     public boolean equals(final Object obj) {
-        if (obj == null) {
-            return false;
-        }
-        if (this.getClass() != obj.getClass()) {
-            return false;
-        }
-        final GenericLock other = (GenericLock) obj;
-        if (this.key != other.key
-                && (this.key == null || !this.key.equals(other.key))) {
-            return false;
-        }
-        return true;
+	if (obj == null) {
+	    return false;
+	}
+	if (this.getClass() != obj.getClass()) {
+	    return false;
+	}
+	final GenericLock other = (GenericLock) obj;
+	if (this.key != other.key && (this.key == null || !this.key.equals(other.key))) {
+	    return false;
+	}
+	return true;
     }
 
     @Override
     public int hashCode() {
-        final int hash = 7;
-        return 71 * hash + (this.key != null ? this.key.hashCode() : 0);
+	final int hash = 7;
+	return 71 * hash + (this.key != null ? this.key.hashCode() : 0);
     }
 
     @Override
     public GenericLock clone() {
-        final GenericLock copy = (GenericLock) super.clone();
-        copy.key = this.key.clone();
-        return copy;
+	final GenericLock copy = (GenericLock) super.clone();
+	copy.key = this.key.clone();
+	return copy;
     }
 
     // Accessor methods
     public GenericKey getKey() {
-        return this.key;
+	return this.key;
     }
 
     // Scriptability
     @Override
-    public void postMoveAction(final boolean ie, final int dirX, final int dirY,
-            final ObjectInventory inv) {
-        final Application app = BrainMaze.getApplication();
-        if (!inv.isItemThere(new PasswallBoots())) {
-            if (!this.key.isInfinite()) {
-                inv.removeItem(this.key);
-            }
-            app.getGameManager().decay();
-            SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                    SoundConstants.SOUND_UNLOCK);
-        } else {
-            SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE,
-                    SoundConstants.SOUND_WALK);
-        }
+    public void postMoveAction(final boolean ie, final int dirX, final int dirY, final ObjectInventory inv) {
+	final Application app = BrainMaze.getApplication();
+	if (!inv.isItemThere(new PasswallBoots())) {
+	    if (!this.key.isInfinite()) {
+		inv.removeItem(this.key);
+	    }
+	    app.getGameManager().decay();
+	    SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_UNLOCK);
+	} else {
+	    SoundManager.playSound(SoundConstants.SOUND_CATEGORY_SOLVING_MAZE, SoundConstants.SOUND_WALK);
+	}
     }
 
     @Override
     public boolean isConditionallySolid(final ObjectInventory inv) {
-        // Handle passwall boots
-        if (inv.isItemThere(new PasswallBoots())) {
-            return false;
-        } else {
-            return !inv.isItemThere(this.key);
-        }
+	// Handle passwall boots
+	if (inv.isItemThere(new PasswallBoots())) {
+	    return false;
+	} else {
+	    return !inv.isItemThere(this.key);
+	}
     }
 
     @Override
@@ -97,21 +91,21 @@ public abstract class GenericLock extends MazeObject {
 
     @Override
     protected void setTypes() {
-        this.type.set(TypeConstants.TYPE_LOCK);
+	this.type.set(TypeConstants.TYPE_LOCK);
     }
 
     @Override
     public int getLayer() {
-        return MazeConstants.LAYER_OBJECT;
+	return MazeConstants.LAYER_OBJECT;
     }
 
     @Override
     public int getCustomProperty(final int propID) {
-        return MazeObject.DEFAULT_CUSTOM_VALUE;
+	return MazeObject.DEFAULT_CUSTOM_VALUE;
     }
 
     @Override
     public void setCustomProperty(final int propID, final int value) {
-        // Do nothing
+	// Do nothing
     }
 }

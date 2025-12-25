@@ -11,22 +11,22 @@ import com.puttysoftware.brainmaze.generic.GenericSingleKey;
 public class CyanKey extends GenericSingleKey {
     // Constructors
     public CyanKey() {
-        super(ColorConstants.COLOR_CYAN);
+	super(ColorConstants.COLOR_CYAN);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Cyan Key";
+	return "Cyan Key";
     }
 
     @Override
     public String getPluralName() {
-        return "Cyan Keys";
+	return "Cyan Keys";
     }
 
     @Override
     public String getDescription() {
-        return "Cyan Keys will unlock Cyan Locks, and can only be used once.";
+	return "Cyan Keys will unlock Cyan Locks, and can only be used once.";
     }
 }

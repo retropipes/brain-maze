@@ -11,23 +11,23 @@ import com.puttysoftware.brainmaze.generic.GenericPassThroughObject;
 public class Door extends GenericPassThroughObject {
     // Constructors
     public Door() {
-        super();
-        this.setTemplateColor(ColorConstants.COLOR_DOOR);
+	super();
+	this.setTemplateColor(ColorConstants.COLOR_DOOR);
     }
 
     // Scriptability
     @Override
     public String getName() {
-        return "Door";
+	return "Door";
     }
 
     @Override
     public String getPluralName() {
-        return "Doors";
+	return "Doors";
     }
 
     @Override
     public String getDescription() {
-        return "Doors are purely decorative.";
+	return "Doors are purely decorative.";
     }
 }

@@ -13,33 +13,31 @@ import com.puttysoftware.brainmaze.generic.MazeObject;
 public class Teleport extends GenericTeleport {
     // Constructors
     public Teleport() {
-        super(0, 0, 0, true, "teleport");
+	super(0, 0, 0, true, "teleport");
     }
 
-    public Teleport(final int destinationRow, final int destinationColumn,
-            final int destinationFloor) {
-        super(destinationRow, destinationColumn, destinationFloor, true,
-                "teleport");
+    public Teleport(final int destinationRow, final int destinationColumn, final int destinationFloor) {
+	super(destinationRow, destinationColumn, destinationFloor, true, "teleport");
     }
 
     @Override
     public String getName() {
-        return "Teleport";
+	return "Teleport";
     }
 
     @Override
     public String getPluralName() {
-        return "Teleports";
+	return "Teleports";
     }
 
     @Override
     public MazeObject editorPropertiesHook() {
-        final MazeEditor me = BrainMaze.getApplication().getEditor();
-        return me.editTeleportDestination(MazeEditor.TELEPORT_TYPE_GENERIC);
+	final MazeEditor me = BrainMaze.getApplication().getEditor();
+	return me.editTeleportDestination(MazeEditor.TELEPORT_TYPE_GENERIC);
     }
 
     @Override
     public String getDescription() {
-        return "Teleports send you to a predetermined destination when stepped on.";
+	return "Teleports send you to a predetermined destination when stepped on.";
     }
 }
