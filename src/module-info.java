@@ -12,6 +12,7 @@ module com.puttysoftware.brainmaze {
     requires org.retropipes.diane.integration;
     requires org.retropipes.diane.internal;
     requires org.retropipes.diane.random;
+    requires org.retropipes.diane.storage;
 
     uses javax.sound.sampled.spi.AudioFileReader;
     uses javax.sound.sampled.spi.FormatConversionProvider;
