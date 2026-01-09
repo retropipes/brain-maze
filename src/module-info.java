@@ -1,7 +1,7 @@
 module com.puttysoftware.brainmaze {
     requires java.desktop;
     requires org.retropipes.diane.asset.image;
-    requires org.retropipes.diane.asset.music;
+    requires org.retropipes.diane.asset.ogg;
     requires org.retropipes.diane.asset.sound;
     requires org.retropipes.diane.edge;
     requires org.retropipes.diane.fileio;

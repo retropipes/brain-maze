@@ -5,31 +5,25 @@ Any questions should be directed to the author via email at: products@puttysoftw
  */
 package com.puttysoftware.brainmaze.resourcemanagers;
 
-import java.io.IOException;
-
-import org.retropipes.diane.asset.music.DianeMusicPlayer;
-
-import com.puttysoftware.brainmaze.BrainMaze;
+import org.retropipes.diane.asset.ogg.DianeOggPlayer;
 
 public class MusicManager {
     private static final String DEFAULT_LOAD_PATH = "/com/puttysoftware/brainmaze/resources/music/";
     private static String LOAD_PATH = MusicManager.DEFAULT_LOAD_PATH;
     private static Class<?> LOAD_CLASS = MusicManager.class;
+    private static DianeOggPlayer CURRENT_MUSIC;
 
     public static void playMusic(final String filename) {
-	try {
-	    DianeMusicPlayer.playSource(
+	    CURRENT_MUSIC = DianeOggPlayer.loadLoopedResource(
 		    MusicManager.LOAD_CLASS.getResource(MusicManager.LOAD_PATH + filename.toLowerCase() + ".ogg"));
-	} catch (IOException e) {
-	    BrainMaze.logError(e);
-	}
+	    CURRENT_MUSIC.start();
     }
 
     public static void stopMusic() {
-	DianeMusicPlayer.stopPlaying();
+	DianeOggPlayer.stopPlaying();
     }
 
     public static boolean isMusicPlaying() {
-	return DianeMusicPlayer.isPlaying();
+	return CURRENT_MUSIC != null && CURRENT_MUSIC.isPlaying();
     }
 }
